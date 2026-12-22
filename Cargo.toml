@@ -13,7 +13,7 @@ homepage = "https://github.com/rerun-io/quiver"
 license = "MIT OR Apache-2.0"
 repository = "https://github.com/rerun-io/quiver"
 rust-version = "1.95.0"
-version = "0.6.2"
+version = "0.7.0"
 
 
 [workspace.dependencies]
@@ -21,8 +21,8 @@ version = "0.6.2"
 # NOTE: no `version`, so that the `quiver_types` → `quiver` dev-dependency (for doctests)
 # is stripped on `cargo publish` (it cannot resolve before `quiver` itself is published):
 quiver = { path = "crates/quiver", default-features = false }
-quiver_types = { path = "crates/quiver_types", version = "0.6.2" }
-quiver_derive = { path = "crates/quiver_derive", version = "0.6.2" }
+quiver_types = { path = "crates/quiver_types", version = "0.7.0" }
+quiver_derive = { path = "crates/quiver_derive", version = "0.7.0" }
 
 # External crates:
 arrow = { version = "59", default-features = false }
