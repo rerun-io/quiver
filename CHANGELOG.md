@@ -6,6 +6,18 @@ This file is updated upon each release by `./scripts/generate_changelog.py`.
 Do NOT add entries here manually — they are generated from PR titles and labels.
 
 
+## 0.7.0 - 2026-12-22
+
+Full diff at https://github.com/rerun-io/quiver/compare/0.6.2..0.7.0
+
+#### ⚠️ Breaking changes
+* Update to arrow 59 [#69](https://github.com/rerun-io/quiver/pull/69) by [@timsaucer](https://github.com/timsaucer)
+
+#### Fixes
+* Derive: avoid `Schema::new` and `RecordBatch::try_new` [#67](https://github.com/rerun-io/quiver/pull/67) by [@abey79](https://github.com/abey79)
+* Derive: support structs without any required column [#67](https://github.com/rerun-io/quiver/pull/67) by [@abey79](https://github.com/abey79)
+
+
 ## 0.6.2 - 2026-11-09
 
 Full diff at https://github.com/rerun-io/quiver/compare/0.6.1..0.6.2
